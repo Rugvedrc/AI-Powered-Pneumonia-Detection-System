@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the paper below."
+title: "AI-Powered Pneumonia Detection System"
+type: software
+authors:
+  - family-names: Chandekar
+    given-names: Rugved Rajesh
+    orcid: "https://orcid.org/0009-0009-4584-0541"
+repository-code: "https://github.com/Rugvedrc/AI-Powered-Pneumonia-Detection-System"
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "Uncertainty-Aware Attention Mechanism for Pneumonia Detection Using Chest X-Rays"
+  authors:
+    - family-names: Bhade
+      given-names: Archana W.
+    - family-names: Chandekar
+      given-names: Rugved Rajesh
+      orcid: "https://orcid.org/0009-0009-4584-0541"
+    - family-names: Deshmukh
+      given-names: Dnyanesh Milind
+  collection-title: "2026 IEEE 5th World Conference on Applied Intelligence and Computing (AIC)"
+  year: 2026
+  start: 1010
+  end: 1015
+  doi: "10.1109/AIC70896.2026.11717041"

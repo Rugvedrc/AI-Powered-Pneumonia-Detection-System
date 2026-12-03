@@ -1,4 +1,9 @@
-# 🫁 AI-Powered Pneumonia Detection System
+# AI-Powered Pneumonia Detection from Chest X-Rays (DenseNet121, Attention, Grad-CAM)
+
+<!-- overview -->
+**Research code and a Streamlit demo for detecting pneumonia in chest X-rays** with an attention-augmented DenseNet121 and Grad-CAM explanations. It accompanies the IEEE AIC 2026 paper *Uncertainty-Aware Attention Mechanism for Pneumonia Detection Using Chest X-Rays* ([DOI](https://doi.org/10.1109/AIC70896.2026.11717041)). Research and education only; not a medical device.
+
+<!-- /overview -->
 
 [![Python](https://img.shields.io/badge/Python-3.8%2B-blue)](https://python.org)
 [![TensorFlow](https://img.shields.io/badge/TensorFlow-2.x-orange)](https://tensorflow.org)
@@ -43,8 +48,7 @@ Try the interactive demo: **[🌐 Pneumonia Detection App](https://huggingface.c
 ### Key Features
 - Upload chest X-rays for instant analysis
 - Real-time Grad-CAM visualization highlighting attention regions
-- Confidence scoring with uncertainty estimates
-- Batch processing support
+- Prediction score shown against the decision threshold
 
 ## 📊 Performance Metrics
 
@@ -97,35 +101,6 @@ streamlit run app.py
 ```
 Access the application at `http://localhost:8501`
 
-### Python API Usage
-```python
-from pneumonia_detector import PneumoniaDetector
-from PIL import Image
-
-# Initialize detector
-detector = PneumoniaDetector()
-
-# Load and predict
-image = Image.open("chest_xray.jpg")
-result = detector.predict(image)
-
-print(f"Prediction: {result['prediction']}")
-print(f"Confidence: {result['confidence']:.2%}")
-print(f"Uncertainty: {result['uncertainty']:.3f}")
-```
-
-### Batch Processing
-```python
-results = detector.batch_predict([
-    "image1.jpg", 
-    "image2.jpg", 
-    "image3.jpg"
-])
-
-for i, result in enumerate(results):
-    print(f"Image {i+1}: {result['prediction']} ({result['confidence']:.1%})")
-```
-
 ## 🧠 Model Architecture
 
 ### Core Components
@@ -149,7 +124,7 @@ Grad-CAM Visualization
 ### Key Features
 
 1. **Attention Mechanisms**: Dual attention (channel + spatial) focuses on clinically relevant lung regions
-2. **Uncertainty Estimation**: Monte Carlo Dropout (50 samples) quantifies prediction confidence
+2. **Uncertainty Estimation**: Monte Carlo Dropout (50 samples) quantifies prediction confidence in the research work; the public demo in `app.py` runs a single forward pass
 3. **Explainability**: Grad-CAM heatmaps show exactly where the model detects pneumonia
 4. **Optimized Threshold**: Data-driven decision boundary at 0.6446 for optimal performance
 
@@ -160,10 +135,9 @@ Grad-CAM Visualization
 - **Uncertainty Scores**: Confidence metrics to identify borderline cases requiring expert review
 - **Clinical Transparency**: Model decisions aligned with radiological features
 
-### Production-Ready Deployment
+### Deployment
 - **Streamlit Web Interface**: User-friendly application for clinical workflows
 - **Model Caching**: Optimized inference for faster predictions
-- **Batch Processing**: Efficient handling of multiple X-rays
 - **GPU Acceleration**: Support for CUDA-enabled devices
 
 ### Medical Safety
@@ -179,11 +153,6 @@ AI-Powered-Pneumonia-Detection-System/
 ├── models/
 │   ├── attention_model.keras       # Trained model weights
 │   └── attention_model_threshold.pkl
-├── src/
-│   ├── model.py                    # Model architecture
-│   ├── utils.py                    # Utility functions
-│   ├── gradcam.py                  # Grad-CAM implementation
-│   └── detector.py                 # Main detector class
 ├── samples/                        # Sample X-ray images
 ├── requirements.txt                # Dependencies
 ├── README.md
@@ -260,3 +229,27 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 Made with ❤️ for advancing medical AI research
 
 </div>
+
+## FAQ
+
+### What model does this project use?
+
+DenseNet121 with channel and spatial attention, built in TensorFlow/Keras.
+
+### Can I use it for diagnosis?
+
+No. It is for research and education and is not approved for clinical use.
+
+### Is there an online demo?
+
+Yes, on [Hugging Face Spaces](https://huggingface.co/spaces/rugvedrc/ai-powered-pneumonia-detection-system).
+
+### How do I cite it?
+
+Use the BibTeX entry above or the "Cite this repository" button ([CITATION.cff](CITATION.cff)).
+
+## Author
+
+Built by **[Rugved Rajesh Chandekar](https://rugved.me/)** ([@Rugvedrc](https://github.com/Rugvedrc)), AI/ML and backend engineer in Bengaluru, India.
+
+[Website](https://rugved.me/) · [LinkedIn](https://linkedin.com/in/rugvedchandekar) · [Google Scholar](https://scholar.google.co.in/citations?user=ujRXbHoAAAAJ&hl=en) · [ORCID](https://orcid.org/0009-0009-4584-0541)
