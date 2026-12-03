@@ -154,7 +154,7 @@ AI-Powered-Pneumonia-Detection-System/
 
 **Authors:**
 - Archana W. Bhade (Government College of Engineering, Aurangabad)
-- Rugved Rajesh Chandekar (Government College of Engineering, Aurangabad)
+- Rugved Chandekar (Government College of Engineering, Aurangabad)
 - Dnyanesh Milind Deshmukh (Government College of Engineering, Aurangabad)
 
 **Status:** Published, 2026 IEEE 5th World Conference on Applied Intelligence and Computing (AIC), pp. 1010 to 1015. DOI: [10.1109/AIC70896.2026.11717041](https://doi.org/10.1109/AIC70896.2026.11717041)
@@ -198,7 +198,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Contact
 
-**Rugved Rajesh Chandekar**
+**Rugved Chandekar**
 - 📧 Email: rugvedchandekar@gmail.com
 - 💻 GitHub: [@Rugvedrc](https://github.com/Rugvedrc)
 - 🤗 HuggingFace: [rugvedrc](https://huggingface.co/rugvedrc)
@@ -237,6 +237,6 @@ Use the BibTeX entry above or the "Cite this repository" button ([CITATION.cff](
 
 ## Author
 
-Built by **[Rugved Rajesh Chandekar](https://rugved.me/)** ([@Rugvedrc](https://github.com/Rugvedrc)), AI/ML and backend engineer in Bengaluru, India.
+Built by **[Rugved Chandekar](https://rugved.me/)** ([@Rugvedrc](https://github.com/Rugvedrc)), AI/ML and backend engineer in Bengaluru, India.
 
 [Website](https://rugved.me/) · [LinkedIn](https://linkedin.com/in/rugvedchandekar) · [Google Scholar](https://scholar.google.co.in/citations?user=ujRXbHoAAAAJ&hl=en) · [ORCID](https://orcid.org/0009-0009-4584-0541)
