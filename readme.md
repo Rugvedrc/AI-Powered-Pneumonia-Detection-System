@@ -9,20 +9,20 @@
 [![TensorFlow](https://img.shields.io/badge/TensorFlow-2.x-orange)](https://tensorflow.org)
 [![Streamlit](https://img.shields.io/badge/Streamlit-1.x-red)](https://streamlit.io)
 [![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
-[![Accuracy](https://img.shields.io/badge/Accuracy-96.33%25-brightgreen)](https://github.com/Rugvedrc/AI-Powered-Pneumonia-Detection-System)
-[![ROC-AUC](https://img.shields.io/badge/ROC--AUC-99.42%25-success)](https://github.com/Rugvedrc/AI-Powered-Pneumonia-Detection-System)
+[![Accuracy](https://img.shields.io/badge/Accuracy-97.18%25-brightgreen)](https://github.com/Rugvedrc/AI-Powered-Pneumonia-Detection-System)
+[![ROC-AUC](https://img.shields.io/badge/ROC--AUC-99.75%25-success)](https://github.com/Rugvedrc/AI-Powered-Pneumonia-Detection-System)
 
-> **Advanced uncertainty-aware attention mechanism achieving 96.33% accuracy in pneumonia detection from chest X-rays**
+> **Advanced uncertainty-aware attention mechanism achieving 97.18% accuracy in pneumonia detection from chest X-rays**
 
 **📄 Paper Status:** Published at **2026 IEEE 5th World Conference on Applied Intelligence and Computing (AIC)** · [IEEE Xplore](https://ieeexplore.ieee.org/document/11717041) · DOI: [10.1109/AIC70896.2026.11717041](https://doi.org/10.1109/AIC70896.2026.11717041)  
 **Title:** *Uncertainty-Aware Attention Mechanism for Pneumonia Detection Using Chest X-Rays*  
-**Authors:** Archana W. Bhade, Smita M. Chavan, Rugved Rajesh Chandekar, Dnyanesh Milind Deshmukh, Aditya Keshav Magar
+**Authors:** Archana W. Bhade, Rugved Rajesh Chandekar, Dnyanesh Milind Deshmukh
 
 ---
 
 ## 🚀 Key Highlights
 
-- **🏅 96.33% Accuracy** with 99.42% ROC-AUC on chest X-ray classification
+- **🏅 97.18% Accuracy** with 99.75% ROC-AUC on chest X-ray classification
 - **🧠 Attention-Augmented DenseNet121** with spatial and channel attention mechanisms
 - **📊 Uncertainty Quantification** via Monte Carlo Dropout for confident predictions
 - **🔍 Explainable AI** using Grad-CAM visualizations showing model focus areas
@@ -54,19 +54,10 @@ Try the interactive demo: **[🌐 Pneumonia Detection App](https://huggingface.c
 
 | Metric | Value |
 |--------|--------|
-| **Accuracy** | 96.33% |
-| **Sensitivity (Recall)** | 96.26% |
-| **Specificity** | 96.53% |
-| **F1-Score** | 97.45% |
-| **ROC-AUC** | 99.42% |
+| **Accuracy** | **97.18%** |
+| **ROC-AUC** | **99.75%** |
 
-### Confusion Matrix Results
-```
-                 Predicted
-               Normal  Pneumonia
-Actual Normal    308      11
-    Pneumonia     32     823
-```
+Results for the proposed model, as reported in the [published paper](https://doi.org/10.1109/AIC70896.2026.11717041).
 
 ## 🛠️ Installation
 
@@ -141,8 +132,6 @@ Grad-CAM Visualization
 - **GPU Acceleration**: Support for CUDA-enabled devices
 
 ### Medical Safety
-- **High Sensitivity (96.26%)**: Minimizes missed pneumonia cases
-- **High Specificity (96.53%)**: Reduces false alarms for healthy patients
 - **Uncertainty Awareness**: Flags ambiguous cases for human review
 
 ## 📁 Project Structure
@@ -165,14 +154,12 @@ AI-Powered-Pneumonia-Detection-System/
 
 **Authors:**
 - Archana W. Bhade (Government College of Engineering, Aurangabad)
-- Smita M. Chavan (Government College of Engineering, Aurangabad)
 - Rugved Rajesh Chandekar (Government College of Engineering, Aurangabad)
 - Dnyanesh Milind Deshmukh (Government College of Engineering, Aurangabad)
-- Aditya Keshav Magar (Government College of Engineering, Aurangabad)
 
 **Status:** Published, 2026 IEEE 5th World Conference on Applied Intelligence and Computing (AIC), pp. 1010 to 1015. DOI: [10.1109/AIC70896.2026.11717041](https://doi.org/10.1109/AIC70896.2026.11717041)
 
-**Abstract:** This work proposes an uncertainty-aware deep learning framework integrating spatial and channel-based attention mechanisms with Monte Carlo Dropout for pneumonia detection from chest X-rays. The attention-augmented DenseNet121 model achieves 96.33% accuracy, 96.26% sensitivity, 96.53% specificity, 97.45% F1-score, and 99.42% ROC-AUC, demonstrating superior performance and explainability for clinical decision support.
+**Summary:** This work proposes an uncertainty-aware deep learning framework integrating spatial and channel-based attention mechanisms with Monte Carlo Dropout for pneumonia detection from chest X-rays. The attention-augmented DenseNet121 model achieves 97.18% accuracy and 99.75% ROC-AUC, demonstrating superior performance and explainability for clinical decision support.
 
 ### Citation
 

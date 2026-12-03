@@ -217,7 +217,7 @@ def main():
     - 🎯 **Attention Mechanism**: Focuses on the most relevant parts of X-ray images
     - 🔄 **Monte Carlo Dropout**: Provides uncertainty estimation for more reliable predictions  
     - 📊 **Grad-CAM Visualization**: Shows exactly where the model is looking
-    - ⚡ **High Performance**: Achieves 96.5% accuracy with excellent sensitivity and specificity
+    - ⚡ **High Performance**: Achieves 97.18% accuracy and 99.75% ROC-AUC
     """)
 
     # Performance Metrics Table
@@ -227,22 +227,16 @@ def main():
         'Metric': [
             'Optimal Threshold',
             'Accuracy', 
-            'Sensitivity (Recall)',
-            'Specificity',
             'ROC-AUC'
         ],
         'Value': [
             '0.6446',
-            '96.50%',
-            '96.26%', 
-            '97.16%',
-            '99.42%'
+            '97.18%',
+            '99.75%'
         ],
         'What This Means': [
             'The number we use to decide if someone has pneumonia or not',
             'How often the AI gets the right answer out of 100 tries',
-            'How good the AI is at finding pneumonia when it really exists', 
-            'How good the AI is at saying someone is healthy when they really are healthy',
             'How well the AI can tell the difference between sick and healthy people'
         ]
     }
@@ -466,7 +460,7 @@ def main():
         - **Model**: DenseNet121 with Attention
         - **Image Size**: {IMG_SIZE[0]}×{IMG_SIZE[1]} pixels
         - **Threshold**: {best_thresh if 'best_thresh' in locals() else 'Loading...'}
-        - **Accuracy**: 96.5%
+        - **Accuracy**: 97.18%
         - **Visualization**: Grad-CAM
         """)
         
